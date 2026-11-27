@@ -212,6 +212,15 @@ const projects = [
         demo: 'https://script.google.com/macros/s/AKfycbzi3sJ_4EvJDmc0z5VltK2subJuKi7T2HPkw7P757DonGxuuLfDoOpCa2t_DZkukozN/exec',
         image: 'project_appscript.jpeg',
     },
+        {
+        title: 'ระบบท้องถิ่นดิจิทัล (Smart e-Service)',
+        description: 'ระบบท้องถิ่นดิจิทัล (Smart e-Service)',
+        tags: ['Next.js', 'Tailwind CSS', 'Shadcn/ui'],
+        category: 'Fullstack',
+        github: '#',
+        demo: 'https://smart-local-dashboard-v1.vercel.app/',
+        image: 'project_appscript.jpeg',
+    },
 ];
 
 const ITEMS_PER_PAGE = 4; // กำหนดจำนวนการ์ดต่อหน้า
