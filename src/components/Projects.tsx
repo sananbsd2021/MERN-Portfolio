@@ -218,7 +218,7 @@ const projects = [
         tags: ['Next.js', 'Tailwind CSS', 'Shadcn/ui'],
         category: 'Fullstack',
         github: '#',
-        demo: 'https://smart-local-v1.vercel.app/',
+        demo: 'https://smart-local-dashboard-v1.vercel.app/',
         image: 'project_appscript.jpeg',
     },
 ];
