@@ -221,6 +221,16 @@ const projects = [
         demo: 'https://smart-local-dashboard-v1.vercel.app/',
         image: 'project_appscript.jpeg',
     },
+        {
+        title: 'ระบบปฏิทินออนไลน์',
+        description: 'ระบบปฏิทินออนไลน์',
+        tags: ['Next.js', 'Tailwind CSS', 'Shadcn/ui'],
+        category: 'Fullstack',
+        github: '#',
+        demo: 'https://app-google-calendar.vercel.app/',
+        image: 'project_appscript.jpeg',
+    },
+    
 ];
 
 const ITEMS_PER_PAGE = 4; // กำหนดจำนวนการ์ดต่อหน้า
