@@ -239,6 +239,15 @@ const projects = [
         demo: 'https://tps-used-car-v2.vercel.app/',
         image: 'project_appscript.jpeg',
     },
+    {
+        title: 'ลงขายรถมือสองใน 3 นาที',
+        description: 'ลงขายรถมือสองใน 3 นาที',
+        tags: ['Next.js', 'Tailwind CSS', 'Shadcn/ui'],
+        category: 'Fullstack',
+        github: '#',
+        demo: 'https://car-quick-v1.vercel.app/',
+        image: 'project_appscript.jpeg',
+    },
 ];
 
 const ITEMS_PER_PAGE = 4; // กำหนดจำนวนการ์ดต่อหน้า
