@@ -245,7 +245,7 @@ const projects = [
         tags: ['Next.js', 'Tailwind CSS', 'Shadcn/ui'],
         category: 'Fullstack',
         github: '#',
-        demo: 'https://car-quick-v1.vercel.app/',
+        demo: 'https://car-quick.vercel.app/',
         image: 'project_appscript.jpeg',
     },
 ];
